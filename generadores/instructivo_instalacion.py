@@ -296,7 +296,7 @@ def contenido(d):
 if __name__ == '__main__':
     construir(
         contenido,
-        os.path.join(DOCUMENTOS, 'borradores', 'Instructivo_instalacion_parcelas_v2.docx'),
+        os.path.join(DOCUMENTOS, 'Instructivo_instalacion_parcelas.docx'),
         titulo='INSTRUCTIVO TÉCNICO DE OPERACIÓN',
         subtitulo='Planeación e instalación de parcelas permanentes de monitoreo en áreas de restauración por nucleación',
         encabezado='Instructivo técnico de operación · Instalación de parcelas de monitoreo · Recurso Hídrico, Aguas de Manizales',
