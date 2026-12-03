@@ -16,7 +16,7 @@ def contenido(d):
     d.p('Probar en campo, antes de la línea base, el método de monitoreo de las parcelas permanentes de restauración de los predios Barcelona y Playa Larga, para confirmar los supuestos del diseño, medir cuánto tiempo toma cada parcela y ajustar la ficha y el instructivo con datos reales.')
 
     d.h1('JUSTIFICACIÓN')
-    d.p('El instructivo de monitoreo se construyó con el diseño de siembra, el protocolo del área y la literatura técnica. Varias de sus decisiones dependen de supuestos que solo se confirman en campo: que la siembra siga el diseño de núcleos, que dos núcleos completos quepan en una parcela de 25 × 50 m, que la ficha se entienda y que dos guardabosques califiquen igual una misma planta. Si alguno de esos supuestos falla durante la línea base, se pierden datos que no se pueden repetir, porque la línea base es la referencia de todas las visitas siguientes. Una prueba corta en pocas parcelas permite corregir a tiempo y con poco costo.')
+    d.p('El instructivo de monitoreo se construyó con el diseño de siembra, el protocolo del área y la literatura técnica. Varias de sus decisiones dependen de supuestos que solo se confirman en campo: que la siembra siga el diseño de núcleos, cuál es su densidad real, cuántos núcleos caben en una parcela de 25 × 50 m, que la ficha se entienda y que dos guardabosques califiquen igual una misma planta. Si alguno de esos supuestos falla durante la línea base, se pierden datos que no se pueden repetir, porque la línea base es la referencia de todas las visitas siguientes. Una prueba corta en pocas parcelas permite corregir a tiempo y con poco costo.')
     d.nota('Criterio técnico:', 'las escalas de vigor y de daño se califican a ojo. Para que los datos de distintos observadores se puedan sumar, hay que medir qué tanto coinciden. La medida usual para escalas ordenadas es el índice kappa ponderado (Cohen, 1968), y un valor de 0,61 o más se considera un acuerdo sustancial (Landis y Koch, 1977).')
 
     d.h1('ALCANCE')
@@ -32,8 +32,9 @@ def contenido(d):
     d.p('Cada pregunta del piloto alimenta una decisión del monitoreo:', sig=True)
     d.tabla([3000, 3000, 2838], [
         ['Pregunta', 'Cómo se verifica', 'Decisión que habilita'],
-        ['¿La siembra sigue el diseño de núcleos de 28 plantas a 2,5 m?', 'Contar las plantas de cada núcleo y medir distancias entre plantas y entre núcleos.', 'Mantener o ajustar la parcela de 25 × 50 m y la regla de anclarla a dos núcleos.'],
-        ['¿Caben dos núcleos completos en 25 × 50 m?', 'Trazar la parcela en campo con cinta y estacas.', 'Tamaño definitivo de la parcela.'],
+        ['¿La siembra sigue el diseño de núcleos de 28 plantas a 2,5 m?', 'Contar las plantas de cada núcleo y medir el diámetro de los núcleos, la distancia entre plantas y la distancia entre bordes de núcleos.', 'Mantener o ajustar la regla de anclar la parcela a dos núcleos.'],
+        ['¿Cuántas plantas por hectárea hay: 630, 1.360 o 1.630?', 'Contar todos los núcleos completos y todas las plantas que quedan dentro de los 25 × 50 m.', 'Densidad real para calcular la supervivencia, plantas por parcela y materiales de la línea base.'],
+        ['¿Cuántos núcleos caben en 25 × 50 m?', 'Trazar la parcela en campo con cinta y estacas.', 'Mantener la parcela de 25 × 50 m o reducirla para que contenga dos núcleos completos.'],
         ['¿Cuánto tarda una parcela?', 'Anotar la hora de inicio y de fin de cada actividad.', 'Número de parcelas por jornada y calendario por sectores.'],
         ['¿La numeración por anillos funciona en campo?', 'Numerar los núcleos con la Figura 4 del instructivo.', 'Confirmar o simplificar la regla de numeración.'],
         ['¿La ficha se entiende y alcanza?', 'Diligenciarla completa y anotar dudas y casillas que faltan o sobran.', 'Ficha versión 5 y ajustes al instructivo.'],
@@ -41,6 +42,7 @@ def contenido(d):
         ['¿Cuántas aves se registran en una visita?', 'Contar durante toda la visita, con hora de inicio y de fin.', 'Forma de registrar las aves.'],
         ['¿El acceso es seguro?', 'Recorrer el camino a cada parcela.', 'Rutas, tiempos de desplazamiento y condiciones para suspender.'],
     ])
+    d.nota('Criterio técnico:', 'la densidad de la siembra no está confirmada. El diseño de núcleos dice 630 plantas por hectárea, el presupuesto que mencionó el operario usa cerca de 1.360 y también se ha hablado de 1.630. Una parcela de 25 × 50 m (0,125 ha) tendría unas 80 plantas con 630 por hectárea, unas 170 con 1.360 y unas 200 con 1.630, es decir, de 3 a 7 núcleos de 28 plantas. Marcar 170 o 200 plantas por parcela alarga mucho la línea base, así que el conteo del piloto define si la parcela se mantiene o se reduce para contener dos núcleos completos. Mientras llegan los documentos del contrato, el piloto marca y evalúa solo dos núcleos por parcela y cuenta el resto.')
 
     d.h1('PERSONAL, MATERIALES Y LOGÍSTICA')
     d.tabla([3400, 1500, 3938], [
@@ -50,7 +52,7 @@ def contenido(d):
         ['Transporte a los predios', 'Según la ruta', 'Desplazamiento a las parcelas.'],
         ['Fichas de campo impresas (versión 4)', '8', 'Cuatro parcelas, dos para la calibración y dos de reserva.'],
         ['Tarjeta de referencia de vigor y de daño', '2', 'Una por guardabosque.'],
-        ['Estacas', '250', '224 plantas (4 parcelas × 56) y repuestos.'],
+        ['Estacas', '250', '224 plantas (4 parcelas × 2 núcleos × 28) y repuestos. Si la parcela se mantiene en 25 × 50 m y la densidad es de 1.360 o más, la línea base necesitará unas 200 por parcela.'],
         ['Etiquetas resistentes a la humedad y marcadores permanentes', '250 y 2', 'Código de cada planta.'],
         ['Cinta métrica de 30 m', '1', 'Diámetros de los núcleos, distancias y trazado de la parcela.'],
         ['Regla de 1 m o flexómetro', '2', 'Altura de las plantas; uno por guardabosque.'],
@@ -62,7 +64,7 @@ def contenido(d):
     d.h1('PROCEDIMIENTO')
     d.pasos([
         'Elegir en el escritorio las cuatro parcelas según el alcance y ubicarlas en el mapa.',
-        'En cada parcela, el profesional instala la parcela y hace la marcación inicial de las plantas (numeración, estacas y croquis); luego se sigue el instructivo de monitoreo completo y se anota la hora de inicio y de fin de cada actividad: ubicación y trazado, marcación, revisión de las plantas, crecimiento del núcleo, lo que llegó solo y cierre.',
+        'En cada parcela, el profesional instala la parcela, cuenta todos los núcleos completos y todas las plantas que quedan dentro de ella, y hace la marcación inicial (numeración, estacas y croquis) de las plantas de dos núcleos completos; luego se sigue el instructivo de monitoreo completo y se anota la hora de inicio y de fin de cada actividad: ubicación y trazado, marcación, revisión de las plantas, crecimiento del núcleo, lo que llegó solo y cierre.',
         'En un núcleo de una de las parcelas, los dos guardabosques califican por separado el vigor, la fase y los tres daños de las 28 plantas, sin comentar entre ellos, y miden la altura de 10 de esas plantas.',
         'Tomar fotos de plantas que representen cada clase de vigor y de daño, para armar las tarjetas de referencia.',
         'Al final de cada día, anotar las dudas sobre la ficha, la numeración y la medición.',
@@ -86,7 +88,7 @@ def contenido(d):
     d.vinetas([
         '**Informe del piloto:** hallazgos, tiempos medidos y ajustes propuestos, en pocas páginas.',
         '**Ficha versión 5 y ajustes al instructivo.**',
-        '**Decisión sobre la parcela y la numeración:** tamaño definitivo y regla para anclarla a dos núcleos.',
+        '**Decisión sobre la parcela y la numeración:** densidad medida, tamaño definitivo y regla para anclarla a dos núcleos.',
         '**Resultado de la calibración:** coincidencia entre guardabosques en vigor, fase, daños y altura.',
         '**Fotos de referencia** de las clases de vigor y de daño, tomadas en los propios predios.',
         '**Tiempo por parcela y por jornada,** para armar el calendario por sectores y estimar el costo de 16 o de 24 parcelas.',
@@ -97,6 +99,7 @@ def contenido(d):
     d.tabla([3400, 5438], [
         ['Riesgo', 'Cómo se maneja'],
         ['Lluvia, neblina o tormenta eléctrica', 'Día de reserva y criterios de suspensión del instructivo (numeral 6).'],
+        ['La densidad real es de 1.360 plantas por hectárea o más', 'Cada parcela de 25 × 50 m tendría de 170 a 200 plantas; con los tiempos medidos se decide con el jefe si se reduce la parcela antes de la línea base.'],
         ['La siembra no sigue el diseño', 'Es justamente lo que se busca saber: se documenta y se propone el ajuste de la parcela.'],
         ['Plantas pisadas durante la prueba', 'Normas de bajo impacto del instructivo; se registra cualquier daño causado.'],
         ['Acceso difícil a alguna parcela', 'Se anota la causa y el tiempo; si no se llega, se elige otra del mismo sector.'],

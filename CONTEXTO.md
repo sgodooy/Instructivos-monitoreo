@@ -96,3 +96,4 @@ La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado
 
 - El entorno de nube «app-guardabosques» permite consultar los servidores de Esri (imagen satelital y metadatos), necesarios para la máscara de vegetación.
 - La usuaria escribe en español y tiene reglas de estilo de escritura en sus preferencias: sin antítesis «no es A, es B», sin fragmentos dramáticos, comas en las listas, pocos guiones largos y conclusiones que aporten algo.
+- Propuesta del piloto (3 dic 2026): ahora verifica la densidad real (630, 1.360 o 1.630 plantas/ha), cuenta todos los núcleos y plantas de cada parcela de 25 × 50 m y marca solo dos núcleos por parcela; con 1.360 o más la parcela tendría 170 a 200 plantas y se decidiría reducirla. Estratificación del caso: cohorte de siembra; con lo sabido, un estrato por predio; las resiembras no crean estratos.
