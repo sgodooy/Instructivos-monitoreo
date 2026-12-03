@@ -77,6 +77,8 @@ La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado
 
 ## Correcciones para la próxima versión
 
+- Hecho en `documentos/borradores/Instructivo_instalacion_parcelas_v2.docx`: el ejemplo de corrección por pendiente usa 20° y se agregó una tabla de 10° a 30°, porque la pendiente real puede ser menor de 30°. El generador `instructivo_instalacion.py` ahora escribe esa v2; el oficial queda intacto.
+
 - Quitar el rebrote en las plantas muertas: una planta con brotes está viva (V). Afecta la ficha («Rebrote y daños: para plantas vivas y muertas») y el instructivo de monitoreo (numeral 9.3, paso 3).
 - Arreglar la referencia del SNIFA en el instructivo de monitoreo (corchetes y asteriscos sueltos).
 - La leyenda de la Figura 7 (clases de daño) se corta en «patóger».

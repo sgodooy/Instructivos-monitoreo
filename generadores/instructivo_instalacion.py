@@ -173,10 +173,19 @@ def contenido(d):
     d.etiqueta('Pasos operativos:')
     d.pasos([
         'Medir con la brújula el rumbo de la línea que une los centros de los dos núcleos; ese rumbo define la orientación del lado mayor de la parcela.',
-        'Trazar con cinta y jalones un rectángulo de 25 × 50 m centrado entre los dos núcleos, con el lado mayor en el rumbo medido (Figura 3). Las distancias son horizontales: en ladera, la distancia sobre el terreno se obtiene dividiendo la distancia horizontal entre el coseno de la pendiente; con 30°, 50 m horizontales equivalen a 57,7 m sobre el terreno.',
+        'Trazar con cinta y jalones un rectángulo de 25 × 50 m centrado entre los dos núcleos, con el lado mayor en el rumbo medido (Figura 3). Las distancias son horizontales: en ladera, la distancia sobre el terreno se obtiene dividiendo la distancia horizontal entre el coseno de la pendiente; con 20°, 50 m horizontales equivalen a 53,2 m sobre el terreno (ver la tabla de corrección por pendiente a continuación).',
         'Verificar que los dos núcleos queden completos dentro del rectángulo. Si no caben, ajustar las dimensiones al mínimo que los contenga y registrar el ajuste.',
         'Registrar con el GPS la posición del centro de la parcela y del centro de cada núcleo, promediando las lecturas durante al menos un minuto en cada punto, y anotar la precisión.',
         'Registrar en la ficha de instalación el rumbo del lado mayor y la pendiente medida.',
+    ])
+    d.p('Corrección de distancias por pendiente: distancia sobre el terreno que corresponde a cada distancia horizontal de la parcela.', sig=True)
+    d.tabla([2200, 2200, 2200, 2238], [
+        ['Pendiente', 'Factor (1 ÷ coseno)', 'Lado de 25 m', 'Lado de 50 m'],
+        ['10°', '1,015', '25,4 m', '50,8 m'],
+        ['15°', '1,035', '25,9 m', '51,8 m'],
+        ['20°', '1,064', '26,6 m', '53,2 m'],
+        ['25°', '1,103', '27,6 m', '55,2 m'],
+        ['30°', '1,155', '28,9 m', '57,7 m'],
     ])
     d.figura('plano-parcela.png', 'Parcela permanente de 25 × 50 m centrada entre dos núcleos contiguos de una misma fila. Medidas de diseño, por verificar en campo.', 15.5)
     d.p('El trazado es temporal: la parcela no lleva estacas en los vértices, y su identificación permanente son los dos núcleos y la marcación de sus individuos. Los vértices pueden reconstruirse en cualquier momento a partir de los centros de los núcleos, el rumbo y las dimensiones registradas.')
@@ -287,7 +296,7 @@ def contenido(d):
 if __name__ == '__main__':
     construir(
         contenido,
-        os.path.join(DOCUMENTOS, 'Instructivo_instalacion_parcelas.docx'),
+        os.path.join(DOCUMENTOS, 'borradores', 'Instructivo_instalacion_parcelas_v2.docx'),
         titulo='INSTRUCTIVO TÉCNICO DE OPERACIÓN',
         subtitulo='Planeación e instalación de parcelas permanentes de monitoreo en áreas de restauración por nucleación',
         encabezado='Instructivo técnico de operación · Instalación de parcelas de monitoreo · Recurso Hídrico, Aguas de Manizales',
