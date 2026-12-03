@@ -83,6 +83,24 @@ def contenido(d):
     tabla_resumen(d, EFECTO)
     d.p('Según el tipo de intervención de la ficha técnica (MADS, 2015), una siembra de restauración ecológica reporta F1 a F4; una de rehabilitación o recuperación puede limitarse a F1 y F3 si su objetivo es, por ejemplo, proteger una ronda hídrica. Un predio con solo encerramiento no tiene indicadores de establecimiento, pero sí de efecto ecológico, y sirve como testigo de restauración pasiva.')
 
+    d.h1('TESTIGOS, REFERENCIA Y CÓMO SE REPORTAN')
+    d.p('Para hablar del efecto de una siembra hacen falta dos comparaciones. La parcela **testigo** muestra qué pasa sin sembrar, por ejemplo en un predio con solo encerramiento. La parcela de **referencia** muestra hacia dónde se quiere llegar: un remanente de páramo o de bosque altoandino en buen estado (Gann et al., 2019).', sig=True)
+    d.etiqueta('Cómo se eligen e instalan:')
+    d.pasos([
+        'Buscar en los predios propios sitios con la misma franja de altitud, pendiente y exposición parecidas y, para el testigo, el mismo uso anterior (por ejemplo, potrero). Cuanto más se parezcan, más se puede atribuir la diferencia a la siembra y no al sitio.',
+        'Instalar parcelas del mismo tamaño que las de seguimiento, con los mismos transectos (F1 y F3) y las mismas subparcelas de regeneración (F2). No se marcan plantas.',
+        'Instalar pocas parcelas de cada tipo por estrato (la cantidad se define con los datos del piloto) y registrar su altitud, pendiente, exposición y uso anterior en la ficha técnica.',
+        'Medirlas en la misma época del año que las parcelas de seguimiento.',
+    ])
+    d.p('El reporte anual presenta los tres tipos de parcela lado a lado. El siguiente ejemplo usa **valores inventados**, solo para mostrar la forma:', sig=True)
+    d.tabla([2300, 1300, 1300, 1300, 1300, 1338], [
+        ['Indicador', 'Siembra', 'Testigo', 'Referencia', 'Frente al testigo', '% de la referencia'],
+        ['F1. Cobertura leñosa (%)', '18', '6', '65', '+12 puntos', '28 %'],
+        ['F2. Regeneración (individuos/ha)', '1.200', '400', '3.500', '+800', '34 %'],
+        ['F3. Especies invasoras (% de puntos)', '15', '25', '2', '−10 puntos', 'No aplica'],
+    ])
+    d.p('Con esos valores, el reporte diría: «la siembra tiene 12 puntos más de cobertura leñosa que el área solo encerrada y va en el 28 % de la cobertura del páramo de referencia; las invasoras ocupan 10 puntos menos que en el testigo». En los indicadores donde menos es mejor, como las invasoras, solo se reporta la diferencia frente al testigo y la distancia a la referencia, sin porcentaje.')
+
     d.h1('CÁLCULO DE LA SUPERVIVENCIA Y DE SU INTERVALO')
     d.p('Como las plantas se agrupan en parcelas, las plantas de una misma parcela no son independientes entre sí. La supervivencia de una siembra se calcula entonces como una razón entre totales por parcela y su error se estima con las parcelas como unidad (Cochran, 1977):', sig=True)
     d.pasos([
