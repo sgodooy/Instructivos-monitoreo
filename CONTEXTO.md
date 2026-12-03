@@ -66,7 +66,8 @@ La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado
 3. Prueba piloto (4 parcelas): verificar la geometría de los núcleos, el tiempo por parcela, la ficha y la calibración entre observadores (kappa ponderado ≥ 0,61). Debe producir fotos de referencia de vigor y daño.
 4. Ficha de instalación imprimible (ofrecida, no hecha).
 5. El instructivo en Claude Docs (https://claude.ai/artifact/EFynMRbpg15CnC5G2DWMPs) quedó desactualizado frente a los Word; falta decidir si se borra o se deja como respaldo.
-6. Instructivo general, ficha técnica de la siembra y ficha preimpresa por parcela (ver «Rumbo del instructivo general»).
+6. Instructivo general y ficha preimpresa por parcela (ver «Rumbo del instructivo general»). La ficha técnica de la siembra y la matriz de indicadores ya tienen borrador v1 en `documentos/borradores/` (generadores `ficha_tecnica_siembra.py` y `matriz_indicadores.py`); faltan su revisión y el método de cobertura y regeneración (F1 a F3), que se prueba en el piloto.
+8. Dron del área SIG (Autel EVO II Pro RTK, comprado en 2023): se envía la solicitud de concepto técnico de `documentos/borradores/Solicitud_concepto_SIG_dron_v1.docx`. Es método complementario; la supervivencia sigue saliendo de las parcelas. En ladera, los vuelos bajos requieren misión de ladera (Slope) o volar más alto.
 7. Pedir dentro de la empresa los documentos que entregó el contratista: diseño aprobado, informes de siembra y mantenimiento, polígonos, especies y cantidades, fechas, resiembras y obligaciones del contrato (por ejemplo, supervivencia mínima garantizada).
 
 ## Correcciones para la próxima versión
@@ -78,6 +79,11 @@ La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado
 - Quitar de la ficha la nota sobre medir en ladera, que no aplica a los guardabosques.
 - En la versión general, quitar Barcelona y Playa Larga impresos en la ficha y los ejemplos atados al caso.
 - Presentar la meta de ±8 puntos como decisión de costo frente a precisión, con el protocolo chileno como antecedente.
+
+## Regla de trabajo con los documentos
+
+- Los cambios nunca reemplazan un documento vigente: cada versión nueva sale con nombre nuevo (por ejemplo, v5) y la anterior se conserva. Los borradores van en `documentos/borradores/`.
+- Toda referencia se verifica (DOI o enlace) antes de citarla, y lo que no tiene respaldo en literatura se marca como propuesta o decisión propia.
 
 ## Entorno
 
