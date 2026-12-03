@@ -1,0 +1,51 @@
+# Contexto: monitoreo de parcelas de restauración
+
+Resume qué existe, qué se decidió y qué falta. Sirve para retomar el trabajo en una conversación nueva. Última actualización: diciembre de 2026.
+
+## Qué es oficial y qué es experimental
+
+- **Oficial:** los documentos de `documentos/` (ver el README). El instructivo de monitoreo es técnico y genérico para cualquier predio; la ficha usa lenguaje sencillo para los guardabosques.
+- **Experimental:** la app BitácoraCampo Plus, en el repositorio `sgodooy/app-guardabosques`. Los documentos de este repositorio no la mencionan. Sus cambios pendientes están en ese repositorio, en `docs/PENDIENTES_APP.md`.
+
+## Cómo se regeneran los documentos
+
+Ver el README. Después de generar cada .docx conviene validarlo, convertirlo a PDF y revisar sus páginas. El formato de la plantilla está descrito en `plantilla/FORMATO.md`.
+
+## Datos del caso actual
+
+- Predios Barcelona (código BR, 137,0 ha) y Playa Larga (PL, 136,1 ha): 273,1 ha en total, de las cuales unas **100 ha están sembradas**.
+- Siembras por sectores (cohortes): un sector en 2024, otro en 2025 y uno en curso en 2026. No se conocen las fechas exactas.
+- El polígono del área sembrada está pedido al contratista (shapefile). Si no llega, la usuaria lo dibuja sobre imagen satelital.
+- El diseño de ejemplo en `diseno/parcelas-diseno.geojson` está trazado sobre los predios completos: 44 nodos y 41 parcelas, después de quitar P10 (bosque), P11 (carretera) y P35 (parche de bosque). Hay que regenerarlo sobre las 100 ha sembradas.
+- La imagen de Esri de la zona es del 23 de enero de 2024 (WorldView-3, 0,31 m). En P06 y P27 se ven platos de siembra de 3 a 4 m separados unos 7 m, un patrón que no coincide con el diseño de núcleos.
+
+## Decisiones vigentes
+
+- **Parcelas:** permanentes de 25 × 50 m, ancladas a dos núcleos contiguos de una fila (56 individuos). Son medidas de diseño, por verificar en campo.
+- **Selección de núcleos:** núcleo 1, el más cercano al nodo; núcleo 2, un vecino de fila elegido por sorteo.
+- **Muestreo:** malla sistemática con arranque aleatorio. Los nodos fuera del marco (bosque, drenaje, vía) se quitan sin reemplazo; los inseguros se reemplazan solo desde una lista de reserva sorteada.
+- **Tamaño de muestra:** 2 % mínimo (protocolo del jefe); se recomienda el 3 % y al menos 8 parcelas por estrato. Para 100 ha: 16 parcelas (2 %) o 24 (3 %).
+- **Metas propuestas:** supervivencia ±8 puntos al 95 % (protocolo chileno de prendimiento, SNIFA) y altura ±20 % (Viani et al., 2018). Están pendientes de aprobación formal.
+- **Estratos:** la cohorte de siembra; altitud, pendiente y exposición se usan como covariables.
+- **Calendario:** rotativo por sectores (por ejemplo, uno distinto cada dos meses); cada sector siempre en los mismos meses. Frecuencia: línea base, semestral los dos primeros años y anual después.
+- **Numeración e instalación:** por anillos, en sentido horario desde el individuo más cercano al norte. La hace el profesional con brújula al instalar la parcela; los guardabosques no tienen brújula, siguen el número de la estaca y reponen las estacas con el croquis.
+- **Código del individuo:** `[predio]-P[parcela]-N[núcleo]-I[individuo]`, por ejemplo BR-P03-N01-I07.
+- **Estados:** V, M, D (sin «no evaluable»). Posición: C, B, F. Fase: Ve, Fl, Fr, NO.
+- **Vigor y daños:** vigor 1 a 3; daños de 0 a 4 con los cortes de ICP Forests (10, 25 y 60 %) para helada, mecánico y fitosanitario. Hojas comidas por invertebrados son daño fitosanitario; el ramoneo por vertebrados es daño mecánico.
+- **Otras:** no se mide el diámetro del tallo (brinzales). Las aves se cuentan durante toda la visita, comparables por hora. No hay estacas de esquina ni preguntas que requieran GPS en la ficha; el punto GPS del centro es opcional.
+- **Lenguaje:** el instructivo usa terminología técnica; la ficha, palabras sencillas (sin «ápice» ni «ramoneo»).
+
+La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado. No está en el repositorio.
+
+## Pendientes
+
+1. Polígono de las 100 ha sembradas y límites de cada sector: con eso se regenera el diseño, se calculan los estratos y se copia el diseño nuevo a la app.
+2. Aprobaciones del jefe: meta de precisión, intensidad (2 % o 3 %), mínimo de 8 parcelas por estrato, línea base dentro del mes siguiente a la siembra, no reemplazar parcelas afectadas por eventos, numeración por anillos y meses del calendario.
+3. Prueba piloto (4 parcelas): verificar la geometría de los núcleos, el tiempo por parcela, la ficha y la calibración entre observadores (kappa ponderado ≥ 0,61). Debe producir fotos de referencia de vigor y daño.
+4. Ficha de instalación imprimible (ofrecida, no hecha).
+5. El instructivo en Claude Docs (https://claude.ai/artifact/EFynMRbpg15CnC5G2DWMPs) quedó desactualizado frente a los Word; falta decidir si se borra o se deja como respaldo.
+
+## Entorno
+
+- El entorno de nube «app-guardabosques» permite consultar los servidores de Esri (imagen satelital y metadatos), necesarios para la máscara de vegetación.
+- La usuaria escribe en español y tiene reglas de estilo de escritura en sus preferencias: sin antítesis «no es A, es B», sin fragmentos dramáticos, comas en las listas, pocos guiones largos y conclusiones que aporten algo.

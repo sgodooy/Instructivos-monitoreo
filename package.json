@@ -1,0 +1,12 @@
+{
+  "name": "instructivos-monitoreo",
+  "private": true,
+  "description": "Instructivos, ficha de campo y diseño de muestreo del monitoreo de parcelas de restauración por nucleación (Aguas de Manizales, Recurso Hídrico).",
+  "scripts": {
+    "figuras": "node generadores/ilustraciones.mjs && node generadores/plano_nucleos.mjs && python3 generadores/recortar_plano.py",
+    "documentos": "python3 generadores/instructivo_instalacion.py && python3 generadores/instructivo_monitoreo.py && python3 generadores/propuesta_piloto.py && node generadores/ficha_campo.cjs"
+  },
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}
