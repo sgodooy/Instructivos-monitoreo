@@ -53,7 +53,7 @@ def contenido(d):
         ('Microcuenca o fuente hídrica que protege', 'Tabla de predios / SIG'),
         ('Ejecutor y número de contrato o convenio', 'Contrato'),
         ('Fecha de inicio y de fin de la siembra', 'Informe de siembra'),
-        ('Periodo de mantenimiento a cargo del ejecutor', 'Contrato'),
+        ('Periodo de mantenimiento a cargo del ejecutor, si el contrato lo incluyó', 'Contrato'),
         ('Inversión total (COP) y qué incluye', 'Contrato / informe financiero'),
     ])
 
@@ -94,9 +94,9 @@ def contenido(d):
         ('Preparación del sitio (plateo, ahoyado, retiro de pasto u otra)', 'Informe de siembra'),
         ('Fertilización o enmiendas (producto, dosis, fecha)', 'Informe de siembra'),
         ('Encerramiento o aislamiento del ganado (fecha y estado)', 'Informe / visita'),
-        ('Mantenimientos realizados (fechas y labores)', 'Informes de mantenimiento'),
+        ('Mantenimientos realizados (fechas, labores y quién los hizo: ejecutor, guardabosques u otro)', 'Informes del ejecutor o registros del área'),
     ])
-    d.p('Resiembras: una fila por evento. Es el dato que más afecta el cálculo de la supervivencia.', sig=True)
+    d.p('Resiembras: una fila por evento, las haga el ejecutor o el área. Es el dato que más afecta el cálculo de la supervivencia.', sig=True)
     d.tabla([1800, 2600, 1700, 2738], [
         ['Fecha', 'Especies', 'Cantidad', 'Fuente'],
         ['', '', '', ''],
@@ -104,7 +104,7 @@ def contenido(d):
         ['', '', '', ''],
     ])
     bloque(d, [
-        ('Supervivencia que reportó el ejecutor (%), fecha y método', 'Informe de mantenimiento'),
+        ('Supervivencia o prendimiento que reportó el ejecutor (%), fecha y método. Solo si el contrato incluyó mantenimiento o una entrega con conteo de plantas; si el ejecutor solo sembró, se marca «No aplica»', 'Informe de entrega o de mantenimiento'),
     ])
 
     d.h1('ÁREA')
