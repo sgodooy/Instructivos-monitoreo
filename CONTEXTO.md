@@ -31,6 +31,11 @@ Ver el README. Después de generar cada .docx conviene validarlo, convertirlo a 
 - El diseño de ejemplo en `diseno/parcelas-diseno.geojson` está trazado sobre los predios completos: 44 nodos y 41 parcelas, después de quitar P10 (bosque), P11 (carretera) y P35 (parche de bosque). Hay que regenerarlo sobre las 100 ha sembradas.
 - La imagen de Esri de la zona es del 23 de enero de 2024 (WorldView-3, 0,31 m). En P06 y P27 se ven platos de siembra de 3 a 4 m separados unos 7 m, un patrón que no coincide con el diseño de núcleos.
 
+## Lo que dicen las visitas de campo (transcripciones de noviembre de 2026, aún sin verificar)
+
+- Visita de la Alcaldía con los contratistas (9 de noviembre): el cucharo (*Myrsine guianensis*) no sobrevivió; el corono (*Xylosma spiculifera*), la quimula (*Citharexylum subflavescens*) y robles de cerca de 1,10 m sí. El pajonal, la pantanera y la falsa poa compiten con las plántulas y se controlan con guadaña cada 3 o 4 meses. En 2024 los núcleos tenían 2 m entre ellos y 12 m de diámetro. La Alcaldía propuso indicadores de monitoreo e «individuos testigo por especie»: uno por especie en cada núcleo. También se propusieron viveros de transición en Barcelona (con nebulizador) y en la casa de Río Blanco humedal.
+- Recorrido con un operario de siembra: sitúa la siembra en 2022-2023 con mantenimiento en 2024; 28 árboles por núcleo, unos 1.360 árboles por hectárea (usado para el presupuesto) y unos 42.000 árboles traídos para esos lotes; mortalidad alta por heladas; resiembras con material de rescate y de viveros locales (Torrecitos), después de lotes traídos de Cundinamarca (otra cordillera, otra procedencia genética). La densidad de 1.360/ha no coincide con la de 630/ha del diseño de núcleos; hay que confirmarla con los documentos del contrato.
+
 ## Decisiones vigentes
 
 - **Parcelas:** permanentes de 25 × 50 m, ancladas a dos núcleos contiguos de una fila (56 individuos). Son medidas de diseño, por verificar en campo.
