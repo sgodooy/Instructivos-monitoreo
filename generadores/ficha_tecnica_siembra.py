@@ -74,7 +74,7 @@ def contenido(d):
         ('Diámetro o longitud de la unidad (m)', 'Diseño aprobado'),
         ('Distancia entre unidades (m)', 'Diseño aprobado'),
         ('Unidades por hectárea y plantas por hectárea', 'Diseño aprobado'),
-        ('Plantas de control o de referencia dentro del diseño, si las hay', 'Diseño aprobado'),
+        ('Plantas de control: sembradas fuera de las unidades para comparar su desempeño con las de dentro. Número y ubicación, si las hay', 'Diseño aprobado'),
     ])
 
     d.h1('ESPECIES SEMBRADAS')
