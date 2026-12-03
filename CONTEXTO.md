@@ -1,6 +1,16 @@
 # Contexto: monitoreo de parcelas de restauración
 
-Resume qué existe, qué se decidió y qué falta. Sirve para retomar el trabajo en una conversación nueva. Última actualización: diciembre de 2026.
+Resume qué existe, qué se decidió y qué falta. Sirve para retomar el trabajo en una conversación nueva. Última actualización: 3 de diciembre de 2026.
+
+## Encargo y forma de trabajo
+
+- La usuaria es practicante del área. Sus documentos son propuestas que entrega a su jefe inmediato; el control documental (código, versión, aprobaciones) se agrega cuando el área los aprueba e incorpora a sus procesos.
+- Lo que se le pidió: el plan de monitoreo de lo ya sembrado. Está estructurado en los documentos actuales y falta ejecutarlo en campo.
+- Lo que propone por iniciativa propia: un instructivo general que sirva para cualquier siembra o intervención, pasada o futura, sin tomar como referencia los parámetros de las siembras actuales.
+- La Secretaría de Ambiente no ha pedido un reporte formal. En una visita sugirió tener un plan de monitoreo para «tener un número» y saber cómo van las siembras. El fin del monitoreo es poder responder con valores concretos a la Secretaría o a cualquier ente que pregunte por el estado y el impacto de la inversión.
+- Los predios los compran el Infi, la Alcaldía o Aguas a particulares, para proteger fuentes hídricas; Aguas los administra.
+- La usuaria puede pedir dentro de la empresa los documentos que el contratista ya entregó (diseños, informes, polígonos).
+- Prefiere que se resuelva todo lo posible con la información disponible y que solo se pregunte lo indispensable, tanto a ella como a su jefe.
 
 ## Qué es oficial y qué es experimental
 
@@ -14,7 +24,9 @@ Ver el README. Después de generar cada .docx conviene validarlo, convertirlo a 
 ## Datos del caso actual
 
 - Predios Barcelona (código BR, 137,0 ha) y Playa Larga (PL, 136,1 ha): 273,1 ha en total, de las cuales unas **100 ha están sembradas**.
-- Siembras por sectores (cohortes): un sector en 2024, otro en 2025 y uno en curso en 2026. No se conocen las fechas exactas.
+- La siembra de 2024 y la de 2025 están en predios distintos, una cohorte por predio (falta confirmar cuál es cuál), así que en este caso cada predio es un estrato. Hay una tercera siembra en curso en 2026. No se conocen las fechas exactas.
+- La siembra es por nucleación. Lo que falta verificar en campo son las medidas de los núcleos (28 individuos, 2,5 m, unos 14 m de diámetro) y si dos núcleos caben en 25 × 50 m.
+- Tipos de predios administrados: restaurados hace años por restauración activa; comprados hace poco con solo encerramiento (retiro de presiones) para proteger fajas y rondas hídricas; y predios con bocatomas, casas u otra infraestructura de la empresa. La usuaria consolida una tabla de predios (destinación, nombre, altitud o coordenadas, propietario, área).
 - El polígono del área sembrada está pedido al contratista (shapefile). Si no llega, la usuaria lo dibuja sobre imagen satelital.
 - El diseño de ejemplo en `diseno/parcelas-diseno.geojson` está trazado sobre los predios completos: 44 nodos y 41 parcelas, después de quitar P10 (bosque), P11 (carretera) y P35 (parche de bosque). Hay que regenerarlo sobre las 100 ha sembradas.
 - La imagen de Esri de la zona es del 23 de enero de 2024 (WorldView-3, 0,31 m). En P06 y P27 se ven platos de siembra de 3 a 4 m separados unos 7 m, un patrón que no coincide con el diseño de núcleos.
@@ -34,6 +46,16 @@ Ver el README. Después de generar cada .docx conviene validarlo, convertirlo a 
 - **Vigor y daños:** vigor 1 a 3; daños de 0 a 4 con los cortes de ICP Forests (10, 25 y 60 %) para helada, mecánico y fitosanitario. Hojas comidas por invertebrados son daño fitosanitario; el ramoneo por vertebrados es daño mecánico.
 - **Otras:** no se mide el diámetro del tallo (brinzales). Las aves se cuentan durante toda la visita, comparables por hora. No hay estacas de esquina ni preguntas que requieran GPS en la ficha; el punto GPS del centro es opcional.
 - **Lenguaje:** el instructivo usa terminología técnica; la ficha, palabras sencillas (sin «ápice» ni «ramoneo»).
+- **Altura:** se mide en cada visita, porque el costo adicional es bajo y registra pérdidas de altura por helada o ramoneo. El crecimiento se analiza en base anual.
+- **Testigos y referencia:** se ubican en los predios propios. Los predios con solo encerramiento sirven para comparar siembra con restauración pasiva; los restaurados hace años, como trayectoria; los remanentes de páramo o bosque, como ecosistema de referencia.
+
+## Rumbo del instructivo general (propuesto, en desarrollo)
+
+- La unidad de muestreo se define con una regla general y una variante por tipo de diseño o intervención; los parámetros de cada caso van en una ficha técnica de la siembra, que llena el profesional con los documentos del contratista y verifica en campo.
+- Una matriz de indicadores en tres niveles (ejecución, establecimiento, efecto ecológico) va dentro del instructivo, sin documento aparte. Cada variable de la ficha debe alimentar un indicador o servir de covariable.
+- Regla de línea base tardía para siembras que no se midieron al sembrar.
+- Ficha preimpresa por parcela, con especie y posición registradas en la instalación.
+- El instructivo general no depende del piloto; el piloto ajusta la campaña de Barcelona y Playa Larga.
 
 La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado. No está en el repositorio.
 
@@ -44,6 +66,18 @@ La usuaria tiene un Excel propio con 32 decisiones, su origen, respaldo y estado
 3. Prueba piloto (4 parcelas): verificar la geometría de los núcleos, el tiempo por parcela, la ficha y la calibración entre observadores (kappa ponderado ≥ 0,61). Debe producir fotos de referencia de vigor y daño.
 4. Ficha de instalación imprimible (ofrecida, no hecha).
 5. El instructivo en Claude Docs (https://claude.ai/artifact/EFynMRbpg15CnC5G2DWMPs) quedó desactualizado frente a los Word; falta decidir si se borra o se deja como respaldo.
+6. Instructivo general, ficha técnica de la siembra y ficha preimpresa por parcela (ver «Rumbo del instructivo general»).
+7. Pedir dentro de la empresa los documentos que entregó el contratista: diseño aprobado, informes de siembra y mantenimiento, polígonos, especies y cantidades, fechas, resiembras y obligaciones del contrato (por ejemplo, supervivencia mínima garantizada).
+
+## Correcciones para la próxima versión
+
+- Quitar el rebrote en las plantas muertas: una planta con brotes está viva (V). Afecta la ficha («Rebrote y daños: para plantas vivas y muertas») y el instructivo de monitoreo (numeral 9.3, paso 3).
+- Arreglar la referencia del SNIFA en el instructivo de monitoreo (corchetes y asteriscos sueltos).
+- La leyenda de la Figura 7 (clases de daño) se corta en «patóger».
+- Verificar el enlace de Aguilar-Garavito y Ramírez (2015), que apunta a un PDF de CIFOR.
+- Quitar de la ficha la nota sobre medir en ladera, que no aplica a los guardabosques.
+- En la versión general, quitar Barcelona y Playa Larga impresos en la ficha y los ejemplos atados al caso.
+- Presentar la meta de ±8 puntos como decisión de costo frente a precisión, con el protocolo chileno como antecedente.
 
 ## Entorno
 
