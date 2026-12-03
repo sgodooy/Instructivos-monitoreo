@@ -26,7 +26,7 @@ ESTABLECIMIENTO = [
     ('S6', 'Costo por planta viva', 'Lo que costó cada planta que sigue viva.', 'Inversión total (E4 × E1) ÷ total estimado de plantas vivas (S2). También por hectárea establecida.', 'COP/planta; COP/ha', 'E1, E4 y S2.', 'Con cada S2.', 'Indicador propuesto para rendición de cuentas.'),
 ]
 EFECTO = [
-    ('F1', 'Cobertura leñosa', 'Proporción del suelo cubierta por copas de plantas leñosas.', 'Longitud de copa interceptada ÷ longitud del transecto, en transectos fijos dentro de cada parcela; en siembras por unidades (núcleos, parches u otras), además, el área de copa de cada unidad a partir de sus diámetros.', '%; m² por unidad', 'Parcelas de seguimiento, testigo y referencia. El dron se suma cuando el área SIG confirme su viabilidad.', 'Anual.', 'Canfield (1941); Wortley et al. (2013).'),
+    ('F1', 'Cobertura leñosa', 'Proporción del suelo cubierta por copas de plantas leñosas.', 'Longitud de copa interceptada ÷ longitud del transecto, en transectos fijos dentro de cada parcela; en siembras por unidades (núcleos, parches u otras), además, el área de copa de cada unidad como elipse: π × diámetro mayor × diámetro menor ÷ 4.', '%; m² por unidad', 'Área de copa: diámetros mayor y menor de la ficha v4, que ya se miden. Transectos: variable nueva, en parcelas de seguimiento, testigo y referencia. El dron se suma cuando el área SIG confirme su viabilidad.', 'Anual.', 'Canfield (1941); Wortley et al. (2013).'),
     ('F2', 'Regeneración natural', 'Leñosas que llegaron solas, sin ser sembradas.', 'Densidad (individuos/ha) y número de especies de leñosas no sembradas en subparcelas fijas.', 'individuos/ha; especies', 'Parcelas de seguimiento, testigo y referencia.', 'Anual.', 'Holl et al. (2020). Viani et al. (2018) muestran que la riqueza exige mucho muestreo para estabilizarse.'),
     ('F3', 'Suelo desnudo', 'Proporción del suelo sin vegetación ni hojarasca.', 'Puntos sobre suelo desnudo ÷ puntos del transecto.', '%', 'Mismos transectos de F1.', 'Anual.', 'Wortley et al. (2013).'),
     ('F4', 'Avance frente al testigo y la referencia', 'Cuánto se diferencia la siembra del área sin siembra y cuánto se acerca al ecosistema de referencia.', 'Diferencia frente al testigo (F1, F2 o F3 de la siembra menos el del testigo) y porcentaje de la referencia (valor de la siembra ÷ valor de la referencia × 100).', 'puntos; %', 'F1 a F3 en los tres tipos de parcela.', 'Anual.', 'Gann et al. (2019); Holl y Aide (2011).'),
@@ -100,7 +100,7 @@ def contenido(d):
     fichas(d, ESTABLECIMIENTO)
     d.h2('Efecto ecológico')
     fichas(d, EFECTO)
-    d.nota('Importante:', 'F1 a F3 requieren medir en las parcelas variables que la ficha de campo v4 no tiene (transectos de cobertura y subparcelas de regeneración). Su método se define en el instructivo general y se prueba en el piloto antes de incluirlo en la ficha. Las metas de cada indicador quedan pendientes: las fija el área con los datos de la línea base.')
+    d.nota('Importante:', 'F1 usa en parte los diámetros de copa que la ficha v4 ya registra; los transectos de F1 y F3 y las subparcelas de regeneración de F2 son variables que la ficha v4 no tiene. Su método se define en el instructivo general y se prueba en el piloto antes de incluirlo en la ficha. Las metas de cada indicador quedan pendientes: las fija el área con los datos de la línea base.')
 
     d.h1('TRAZABILIDAD')
     d.p('Relación entre las variables de la ficha de campo v4 y los indicadores:', sig=True)
@@ -113,6 +113,8 @@ def contenido(d):
         ['Fase fenológica', 'Ninguno', 'Revisar con el área. Puede quedar como dato opcional si interesa para colecta de semillas.'],
         ['Conteo de aves', 'Ninguno', 'Revisar con el área. Si se busca medir atracción de fauna, conviene un protocolo propio fuera de la ficha.'],
         ['Posición en el núcleo', 'Explica S1 y S3', 'Se mantiene; se imprime desde la instalación.'],
+        ['Diámetros mayor y menor de copa del núcleo', 'F1 (área de copa de la unidad)', 'Se mantiene.'],
+        ['¿Las copas del borde se tocan?', 'Apoya F1', 'Se mantiene como dato rápido de cierre de copas.'],
     ])
 
     d.h1('REFERENCIAS')
