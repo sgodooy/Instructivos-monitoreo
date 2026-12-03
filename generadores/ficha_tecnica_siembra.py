@@ -80,7 +80,7 @@ def contenido(d):
     d.h1('ESPECIES SEMBRADAS')
     d.p('Una fila por especie. La posición se anota solo si el diseño asigna lugares fijos dentro de la unidad de siembra (por ejemplo, centro, borde o franja de una unidad).', sig=True)
     d.tabla([2400, 1300, 1200, 1500, 1400, 1038], [
-        ['Especie (nombre científico y común)', 'Posición en la unidad', 'Cantidad sembrada', 'Vivero de origen', 'Altura al sembrar (cm)', 'Fuente'],
+        ['Especie (nombre científico y común)', 'Posición en la unidad', 'Cantidad sembrada', 'Origen del material (vivero, rescate o región)', 'Altura al sembrar (cm)', 'Fuente'],
         ['', '', '', '', '', ''],
         ['', '', '', '', '', ''],
         ['', '', '', '', '', ''],
@@ -94,6 +94,7 @@ def contenido(d):
         ('Preparación del sitio (plateo, ahoyado, retiro de pasto u otra)', 'Informe de siembra'),
         ('Fertilización o enmiendas (producto, dosis, fecha)', 'Informe de siembra'),
         ('Encerramiento o aislamiento del ganado (fecha y estado)', 'Informe / visita'),
+        ('Control de herbáceas que compiten (pajonal, pantanera, falsa poa): método y frecuencia, por ejemplo guadaña cada 3 o 4 meses', 'Informes / guardabosques'),
         ('Mantenimientos realizados (fechas, labores y quién los hizo: ejecutor, guardabosques u otro)', 'Informes del ejecutor o registros del área'),
     ])
     d.p('Resiembras: una fila por evento, las haga el ejecutor o el área. Es el dato que más afecta el cálculo de la supervivencia.', sig=True)
@@ -138,6 +139,7 @@ def contenido(d):
         ['Diámetro o longitud de la unidad (m)', '', '', ''],
         ['Distancia entre unidades (m)', '', '', ''],
         ['Unidades completas por parcela', '', '', ''],
+        ['Plantas por hectárea (comparar diseño, presupuesto y campo)', '', '', ''],
         ['Especies presentes que no figuran en el listado', '', '', ''],
     ])
 
