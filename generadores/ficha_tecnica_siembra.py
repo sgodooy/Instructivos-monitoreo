@@ -78,7 +78,7 @@ def contenido(d):
     ])
 
     d.h1('ESPECIES SEMBRADAS')
-    d.p('Una fila por especie. La posición se anota solo si el diseño asigna lugares fijos dentro de la unidad (por ejemplo, centro, borde o franja de un núcleo).', sig=True)
+    d.p('Una fila por especie. La posición se anota solo si el diseño asigna lugares fijos dentro de la unidad de siembra (por ejemplo, centro, borde o franja de una unidad).', sig=True)
     d.tabla([2400, 1300, 1200, 1500, 1400, 1038], [
         ['Especie (nombre científico y común)', 'Posición en la unidad', 'Cantidad sembrada', 'Vivero de origen', 'Altura al sembrar (cm)', 'Fuente'],
         ['', '', '', '', '', ''],
