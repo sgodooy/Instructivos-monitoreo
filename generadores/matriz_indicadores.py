@@ -40,7 +40,7 @@ def tabla_resumen(d, filas):
 
 def fichas(d, filas):
     for c, n, de, f, u, fu, fr, r in filas:
-        d.h2(f'{c}. {n}')
+        d.h3(f'{c}. {n}')
         d.tabla([2400, 6438], [
             ['Elemento', 'Contenido'],
             ['Definición', de],
